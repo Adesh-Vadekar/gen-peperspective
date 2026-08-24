@@ -48,7 +48,7 @@ export async function findOrCreateConversation(userId: string, otherId: string) 
       .select("conversation_id")
       .eq("user_id", otherId)
       .in("conversation_id", ids);
-    if (shared && shared.length) return shared[0].conversation_id;
+    if (shared && shared[0]) return shared[0].conversation_id;
   }
   const { data: conv, error } = await supabase
     .from("conversations")
