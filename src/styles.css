@@ -6,7 +6,7 @@
 
 /*
  * GENPERSONIA design system.
- * Electric Violet accent on a deep ink surface. Premium, minimal, intellectual.
+ * Editorial ink with Electric Violet and cyan signals. Social, crisp, intellectual.
  * All colors are oklch semantic tokens. Never hardcode colors in components.
  */
 
@@ -17,7 +17,7 @@
   --radius-xl: calc(var(--radius) + 4px);
   --radius-2xl: calc(var(--radius) + 8px);
   --radius-3xl: calc(var(--radius) + 12px);
-  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -60,29 +60,29 @@
 }
 
 :root {
-  --radius: 0.75rem;
+  --radius: 0.5rem;
 
-  --background: oklch(0.16 0.022 285);
-  --foreground: oklch(0.965 0.006 285);
-  --surface: oklch(0.2 0.026 285);
-  --surface-2: oklch(0.235 0.03 286);
+  --background: oklch(0.15 0.02 290);
+  --foreground: oklch(0.965 0.012 300);
+  --surface: oklch(0.185 0.022 290);
+  --surface-2: oklch(0.225 0.028 290);
 
-  --card: oklch(0.2 0.026 285);
-  --card-foreground: oklch(0.965 0.006 285);
-  --popover: oklch(0.205 0.028 285);
-  --popover-foreground: oklch(0.965 0.006 285);
+  --card: oklch(0.185 0.022 290);
+  --card-foreground: oklch(0.965 0.012 300);
+  --popover: oklch(0.19 0.024 290);
+  --popover-foreground: oklch(0.965 0.012 300);
 
-  --primary: oklch(0.63 0.245 297);
-  --primary-foreground: oklch(0.99 0.005 300);
-  --primary-glow: oklch(0.74 0.19 305);
+  --primary: oklch(0.66 0.22 300);
+  --primary-foreground: oklch(0.98 0.01 300);
+  --primary-glow: oklch(0.76 0.135 195);
 
   --secondary: oklch(0.26 0.032 286);
   --secondary-foreground: oklch(0.95 0.008 285);
 
   --muted: oklch(0.25 0.028 286);
-  --muted-foreground: oklch(0.7 0.02 287);
+  --muted-foreground: oklch(0.69 0.018 290);
 
-  --accent: oklch(0.3 0.06 296);
+  --accent: oklch(0.29 0.055 296);
   --accent-foreground: oklch(0.97 0.008 300);
 
   --destructive: oklch(0.62 0.21 22);
@@ -90,8 +90,8 @@
   --success: oklch(0.7 0.15 158);
   --warning: oklch(0.78 0.15 78);
 
-  --border: oklch(0.3 0.028 287);
-  --input: oklch(0.3 0.028 287);
+  --border: oklch(0.29 0.025 290);
+  --input: oklch(0.29 0.025 290);
   --ring: oklch(0.63 0.245 297);
 
   --chart-1: oklch(0.63 0.245 297);
@@ -109,13 +109,9 @@
   --sidebar-border: oklch(0.28 0.028 287);
   --sidebar-ring: oklch(0.63 0.245 297);
 
-  --gradient-violet: linear-gradient(135deg, var(--primary), var(--primary-glow));
-  --gradient-aura: radial-gradient(
-    60% 60% at 50% 0%,
-    color-mix(in oklab, var(--primary) 28%, transparent),
-    transparent 70%
-  );
-  --shadow-elevated: 0 24px 60px -24px color-mix(in oklab, var(--primary) 45%, transparent);
+  --gradient-violet: linear-gradient(135deg, var(--primary), var(--primary));
+  --gradient-aura: none;
+  --shadow-elevated: 0 20px 45px -28px color-mix(in oklab, var(--foreground) 18%, transparent);
 }
 
 @layer base {
@@ -139,7 +135,7 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.02em;
+    letter-spacing: 0;
   }
 }
 
@@ -160,10 +156,39 @@
   border-radius: var(--radius-lg);
 }
 
+@utility editorial-rule {
+  border-color: color-mix(in oklab, var(--border) 76%, transparent);
+}
+
+@utility hide-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility feed-reveal {
+  animation: feed-reveal 420ms ease-out both;
+}
+
 @utility eyebrow {
   font-family: var(--font-display);
   text-transform: uppercase;
   letter-spacing: 0.18em;
   font-size: 0.7rem;
   color: var(--color-muted-foreground);
+}
+
+@keyframes feed-reveal {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
