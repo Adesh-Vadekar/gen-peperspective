@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#17151d" />
+    <title>GENPERSONIA — Explore perspectives</title>
+    <meta
+      name="description"
+      content="A community built to help you explore ideas, understand different perspectives and discover people who make you think."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GENPERSONIA — Explore perspectives" />
+    <meta
+      property="og:description"
+      content="See the perspectives. Think for yourself."
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to topics</a>
+    <div class="app-frame">
+      <aside class="desktop-rail" aria-label="Main navigation">
+        <a class="brand-lockup" href="#top" aria-label="GENPERSONIA home">
+          <span class="brand-mark" aria-hidden="true">G</span>
+          <span>GENPERSONIA</span>
+        </a>
+        <p class="rail-caption">See the perspectives.<br />Think for yourself.</p>
+        <nav class="rail-nav">
+          <a class="nav-link is-active" href="#topics" aria-current="page">
+            <span class="nav-symbol" aria-hidden="true">◈</span> Discover
+          </a>
+          <a class="nav-link" href="#connection">
+            <span class="nav-symbol" aria-hidden="true">⌁</span> Connect
+          </a>
+          <a class="nav-link" href="https://gen-peperspective.lovable.app/explore">
+            <span class="nav-symbol" aria-hidden="true">↗</span> Full community
+          </a>
+        </nav>
+        <div class="rail-note">
+          <span class="signal-dot" aria-hidden="true"></span>
+          <p>Curiosity begins<br />where certainty ends.</p>
+        </div>
+      </aside>
+
+      <div class="site-column" id="top">
+        <header class="topbar">
+          <a class="mobile-brand" href="#top">GENPERSONIA<span>.</span></a>
+          <p class="topbar-tagline">An open space for thoughtful disagreement.</p>
+          <a class="topbar-action" href="https://gen-peperspective.lovable.app/auth">
+            Sign in <span aria-hidden="true">↗</span>
+          </a>
+        </header>
+
+        <main class="content-layout" id="main">
+          <div class="feed-column">
+            <section class="intro" aria-labelledby="page-title">
+              <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span> Ideas worth sitting with</p>
+              <h1 id="page-title">Read the room.<br /><span>Then read another.</span></h1>
+              <p class="intro-copy">
+                Explore the reasons behind different viewpoints. Keep your mind open, and your own judgment.
+              </p>
+              <div class="intro-meta">
+                <span class="meta-rule" aria-hidden="true"></span>
+                <span>DISCOVER · REFLECT · DISCUSS</span>
+              </div>
+            </section>
+
+            <section class="topic-section" id="topics" aria-labelledby="topics-title">
+              <div class="section-heading">
+                <div>
+                  <p class="eyebrow">A living conversation</p>
+                  <h2 id="topics-title">Explore topics</h2>
+                </div>
+                <p class="topic-count" id="topic-count">Waiting for connection</p>
+              </div>
+
+              <label class="search-field" for="topic-search">
+                <span aria-hidden="true">⌕</span>
+                <span class="visually-hidden">Search topics</span>
+                <input id="topic-search" type="search" placeholder="Search ideas or questions" autocomplete="off" />
+                <kbd>/</kbd>
+              </label>
+              <div class="category-filters" id="category-filters" aria-label="Filter by category"></div>
+              <div class="topic-list" id="topic-list" aria-live="polite" aria-busy="false">
+                <div class="empty-state">
+                  <span class="empty-mark" aria-hidden="true">◎</span>
+                  <h3>Connect to see the conversation</h3>
+                  <p>Add your Lovable Cloud project URL and publishable key in the panel to load published topics.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <aside class="right-column" aria-label="Account and connection">
+            <section class="tool-panel" id="connection" aria-labelledby="connection-title">
+              <div class="panel-heading">
+                <span class="panel-index">01</span>
+                <div>
+                  <p class="eyebrow">Live data</p>
+                  <h2 id="connection-title">Connect your site</h2>
+                </div>
+              </div>
+              <p class="panel-copy">Use the public connection details from your Lovable Cloud project to show its published topics here.</p>
+              <form class="form-stack" id="connection-form">
+                <label for="project-url">Project URL</label>
+                <input id="project-url" name="project-url" type="url" placeholder="https://your-project.supabase.co" autocomplete="url" required />
+                <label for="publishable-key">Publishable key</label>
+                <input id="publishable-key" name="publishable-key" type="password" placeholder="sb_publishable_…" autocomplete="off" required />
+                <button class="button button-primary" type="submit">Connect to Cloud <span aria-hidden="true">→</span></button>
+              </form>
+              <p class="status-message" id="connection-status" role="status">Not connected yet.</p>
+              <p class="security-note">Use a publishable key only. Never enter a secret or service-role key here.</p>
+            </section>
+
+            <section class="tool-panel member-panel" aria-labelledby="member-title">
+              <div class="panel-heading">
+                <span class="panel-index panel-index-cyan">02</span>
+                <div>
+                  <p class="eyebrow">Your membership</p>
+                  <h2 id="member-title">Join the exchange</h2>
+                </div>
+              </div>
+              <div id="signed-out-view">
+                <p class="panel-copy">Sign in to your existing account, or continue in the full community.</p>
+                <form class="form-stack" id="sign-in-form">
+                  <label for="member-email">Email</label>
+                  <input id="member-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required disabled />
+                  <label for="member-password">Password</label>
+                  <input id="member-password" name="password" type="password" placeholder="Your password" autocomplete="current-password" required disabled />
+                  <button class="button button-secondary" type="submit" disabled>Sign in</button>
+                </form>
+                <p class="status-message" id="auth-status" role="status">Connect first to sign in from this page.</p>
+                <a class="text-link" href="https://gen-peperspective.lovable.app/auth?mode=signup">Create an account in the full community <span aria-hidden="true">↗</span></a>
+              </div>
+              <div id="signed-in-view" hidden>
+                <p class="signed-in-copy">Signed in as <strong id="signed-in-email"></strong></p>
+                <button class="button button-secondary" id="sign-out-button" type="button">Sign out</button>
+                <p class="status-message" id="auth-status-signed-in" role="status"></p>
+              </div>
+            </section>
+
+            <a class="full-community-link" href="https://gen-peperspective.lovable.app/">
+              <span><span class="eyebrow">More ways to explore</span><strong>Open the full community</strong></span>
+              <span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+          </aside>
+        </main>
+
+        <footer class="site-footer">
+          <span>GENPERSONIA</span>
+          <span>See the perspectives. Think for yourself.</span>
+        </footer>
+      </div>
+    </div>
+
+    <nav class="mobile-tabs" aria-label="Mobile navigation">
+      <a class="mobile-tab is-active" href="#topics" aria-current="page"><span aria-hidden="true">◈</span>Discover</a>
+      <a class="mobile-tab" href="#connection"><span aria-hidden="true">⌁</span>Connect</a>
+      <a class="mobile-tab" href="https://gen-peperspective.lovable.app/explore"><span aria-hidden="true">↗</span>Community</a>
+    </nav>
+  </body>
+</html>

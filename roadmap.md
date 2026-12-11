@@ -1,8 +1,5 @@
-# Redesign roadmap
+# Current task roadmap
 
-- [ ] Refresh visual tokens, fonts, and shared surface styling
-- [ ] Rebuild the public home as an app-first social discovery experience
-- [ ] Update desktop and mobile member navigation
-- [ ] Restyle the feed composer and posts
-- [ ] Harmonize public header, topic cards, and sign-in screen
-- [ ] Verify mobile and desktop rendering, navigation, and preview health
+- [ ] Create a standalone GENPERSONIA page in HTML, CSS, and JavaScript
+- [ ] Add a safe Lovable Cloud connection and live published-topic browsing
+- [ ] Package the files with clear setup notes and verify the preview

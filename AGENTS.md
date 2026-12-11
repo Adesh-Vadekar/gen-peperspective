@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Use an app-first, text-led editorial social layout with a persistent desktop rail and mobile tab bar so discovery feels familiar and immediate.
+- Keep any downloadable static starter separate from the TanStack app, using only browser-safe publishable credentials and existing row-level security for direct data access.
