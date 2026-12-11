@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -23,6 +23,7 @@ export type Database = {
           id: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           body: string
@@ -49,6 +50,7 @@ export type Database = {
           name: string
           slug: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -71,6 +73,7 @@ export type Database = {
           last_read_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           conversation_id: string
           last_read_at?: string
@@ -97,6 +100,7 @@ export type Database = {
           id: string
           last_message_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -117,6 +121,7 @@ export type Database = {
           id: string
           sender_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           conversation_id: string
@@ -147,6 +152,7 @@ export type Database = {
           follower_id: string
           following_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           follower_id: string
@@ -169,6 +175,7 @@ export type Database = {
           related_report_id: string | null
           target_user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id: string
@@ -208,6 +215,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body?: string | null
           created_at?: string
@@ -241,6 +249,7 @@ export type Database = {
           reply_to: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -284,6 +293,7 @@ export type Database = {
           perspective_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           joined_at?: string
           perspective_id: string
@@ -317,6 +327,7 @@ export type Database = {
           title: string
           topic_id: string
         }
+        ComputedFields: never
         Insert: {
           content?: string
           created_at?: string
@@ -359,6 +370,7 @@ export type Database = {
           id: string
           post_id: string
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           body: string
@@ -394,6 +406,7 @@ export type Database = {
           title: string | null
           type: string
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           body: string
@@ -441,6 +454,7 @@ export type Database = {
           updated_at: string
           username: string
         }
+        ComputedFields: never
         Insert: {
           account_status?: string
           avatar_url?: string | null
@@ -484,6 +498,7 @@ export type Database = {
           target_type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -515,6 +530,7 @@ export type Database = {
           target_id: string
           target_type: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           details?: string | null
@@ -549,6 +565,7 @@ export type Database = {
           item_type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -582,6 +599,7 @@ export type Database = {
           updated_at: string
           view_count: number
         }
+        ComputedFields: never
         Insert: {
           archive_at?: string | null
           category_id?: string | null
@@ -631,6 +649,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
